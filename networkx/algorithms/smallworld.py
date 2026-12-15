@@ -398,3 +398,4 @@ def omega(G, niter=5, nrand=10, seed=None):
     omega = (Lr / L) - (C / Cl)
 
     return float(omega)
+# Thay đổi không ảnh hưởng đến lỗi, commit 8
