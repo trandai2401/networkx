@@ -304,3 +304,4 @@ def incremental_closeness_centrality(
         G.add_edge(u, v)
 
     return closeness_dict
+# Thay đổi không ảnh hưởng đến lỗi, commit 10
