@@ -75,3 +75,4 @@ def reverse(G, copy=True):
         raise nx.NetworkXError("Cannot reverse an undirected graph.")
     else:
         return G.reverse(copy=copy)
+# Thay đổi không ảnh hưởng đến lỗi, commit 23
