@@ -93,7 +93,7 @@ def change_color(u, X, Y, N, H, F, C, L):
             # 'v' witnesses F[v] -> X
             H[(F[v], X)] += 1
 
-        if N[(v, Y)] == 1:
+        if N[(v, Y)] != 1:
             # 'v' no longer witnesses F[v] -> Y
             H[(F[v], Y)] -= 1
 
