@@ -86,3 +86,4 @@ def junction_tree(G):
         junction_tree.remove_edge(edge[0], edge[1])
 
     return junction_tree
+# Thay đổi không ảnh hưởng đến lỗi, commit 3
