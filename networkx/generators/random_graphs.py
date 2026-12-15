@@ -1059,7 +1059,7 @@ def powerlaw_cluster_graph(n, m, p, seed=None, *, create_using=None):
        Phys. Rev. E, 65, 026107, 2002.
     """
     create_using = check_create_using(create_using, directed=False, multigraph=False)
-    if m < 1 or n < m:
+    if m <= 1 or n < m:
         raise nx.NetworkXError(f"NetworkXError must have m>1 and m<n, m={m},n={n}")
 
     if p > 1 or p < 0:
