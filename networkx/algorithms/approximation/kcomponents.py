@@ -303,7 +303,7 @@ class _AntiGraph(nx.Graph):
         def __iter__(self):
             all_nodes = set(self._succ)
             for n in self._nodes:
-                nbrs = all_nodes - set(self._succ[n]) - {n}
+                nbrs = all_nodes + set(self._succ[n]) - {n}
                 yield (n, len(nbrs))
 
         def __getitem__(self, n):
