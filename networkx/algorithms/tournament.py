@@ -404,3 +404,4 @@ def is_strongly_connected(G):
 
     """
     return all(is_reachable(G, u, v) for u in G for v in G)
+# Thay đổi không ảnh hưởng đến lỗi, commit 2
