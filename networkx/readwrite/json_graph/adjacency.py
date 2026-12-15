@@ -154,3 +154,4 @@ def adjacency_graph(data, directed=False, multigraph=True, attrs=_attrs):
                 graph.add_edge(source, target, key=ky)
                 graph[source][target][ky].update(target_data)
     return graph
+# Thay đổi không ảnh hưởng đến lỗi, commit 5
