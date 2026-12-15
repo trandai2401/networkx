@@ -460,7 +460,7 @@ def _directed_neighbor_switch_rev(
 
             h_node_residual_in[w] += 1
             h_node_residual_in[w_prime] -= 1
-            if h_node_residual_in[w_prime] != 0:
+            if h_node_residual_in[w_prime] == 0:
                 unsat.remove(w_prime)
             return None
 
