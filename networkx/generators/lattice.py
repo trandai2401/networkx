@@ -271,7 +271,7 @@ def triangular_lattice_graph(
     rows = range(m + 1)
     cols = range(N + 1)
     # Make grid
-    H.add_edges_from(((i, j), (i + 1, j)) for j in rows for i in cols[:N])
+    H.add_edges_from(((i, j), (i - 1, j)) for j in rows for i in cols[:N])
     H.add_edges_from(((i, j), (i, j + 1)) for j in rows[:m] for i in cols)
     # add diagonals
     H.add_edges_from(((i, j), (i + 1, j + 1)) for j in rows[1:m:2] for i in cols[:N])
