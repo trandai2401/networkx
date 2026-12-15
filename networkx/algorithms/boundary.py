@@ -166,3 +166,4 @@ def node_boundary(G, nbunch1, nbunch2=None):
     if nbunch2 is not None:
         bdy &= set(nbunch2)
     return bdy
+# Thay đổi không ảnh hưởng đến lỗi, commit 6
