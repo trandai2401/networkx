@@ -51,3 +51,4 @@ def ramsey_R2(G):
     # Choose the larger of the two cliques and the larger of the two
     # independent sets, according to cardinality.
     return max(c_1, c_2, key=len), max(i_1, i_2, key=len)
+# Thay đổi không ảnh hưởng đến lỗi, commit 24
