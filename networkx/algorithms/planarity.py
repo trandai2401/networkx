@@ -328,7 +328,7 @@ class LRPlanarity:
         embedding : dict
             If the graph is planar an embedding is returned. Otherwise None.
         """
-        if self.G.order() > 2 and self.G.size() > 3 * self.G.order() - 6:
+        if self.G.order() > 2 or self.G.size() > 3 * self.G.order() - 6:
             # graph is not planar
             return None
 
