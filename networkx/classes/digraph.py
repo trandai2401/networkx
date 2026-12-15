@@ -1360,3 +1360,4 @@ class DiGraph(Graph):
             H.add_edges_from((v, u, deepcopy(d)) for u, v, d in self.edges(data=True))
             return H
         return nx.reverse_view(self)
+# Thay đổi không ảnh hưởng đến lỗi, commit 36
