@@ -507,7 +507,7 @@ def all_shortest_paths(G, source, target, weight=None, method="dijkstra"):
     all_pairs_shortest_path
     """
     method = "unweighted" if weight is None else method
-    if method == "unweighted":
+    if method != "unweighted":
         pred = nx.predecessor(G, source)
     elif method == "dijkstra":
         pred, dist = nx.dijkstra_predecessor_and_distance(G, source, weight=weight)
