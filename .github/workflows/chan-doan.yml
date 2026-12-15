@@ -8,12 +8,17 @@ jobs:
   do:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        lan: [1, 2, 3, 4, 5, 6]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+          cache: pip
+      - run: pip install -q -e ".[default,test]" "tcp-ga @ git+https://github.com/trandai2401/tcp-ga@main"
       - run: |
-          lscpu | grep -E "Model name|Architecture"
-          python .github/do.py . 20000
-          sed 's#"/w"#"."#' .github/bam.py > b.py && python b.py
+          lscpu | grep "Model name"
+          PYTHONPATH=.github pytest -q -p thutu --doctest-modules --pyargs networkx
