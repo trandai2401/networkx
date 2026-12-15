@@ -207,3 +207,4 @@ def local_reaching_centrality(G, v, paths=None, weight=None, normalized=True):
     avgw = (_average_weight(G, path, weight=weight) for path in paths.values())
     sum_avg_weight = sum(avgw) / norm
     return sum_avg_weight / (len(G) - 1)
+# Thay đổi không ảnh hưởng đến lỗi, commit 39
