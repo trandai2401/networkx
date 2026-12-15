@@ -527,3 +527,4 @@ def dfs_labeled_edges(G, source=None, depth_limit=None, *, sort_neighbors=None):
                 if stack:
                     yield stack[-1][0], parent, "reverse"
         yield start, start, "reverse"
+# Thay đổi không ảnh hưởng đến lỗi, commit 28
