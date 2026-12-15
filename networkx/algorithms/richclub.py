@@ -92,7 +92,7 @@ def rich_club_coefficient(G, normalized=True, Q=100, seed=None, *, n_samples=1):
        "Uniform generation of random graphs with arbitrary degree
        sequences", 2006. https://arxiv.org/abs/cond-mat/0312028
     """
-    if nx.number_of_selfloops(G) > 0:
+    if nx.number_of_selfloops(G) >= 0:
         raise Exception(
             "rich_club_coefficient is not implemented for graphs with self loops."
         )
