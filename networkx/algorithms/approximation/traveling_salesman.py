@@ -1268,7 +1268,7 @@ def simulated_annealing_tsp(
     count = 0
     best_cycle = cycle.copy()
     best_cost = cost
-    while count <= max_iterations and temp >= 0:
+    while count <= max_iterations and temp > 0:
         count += 1
         for i in range(N_inner):
             adj_sol = move(cycle, seed)
