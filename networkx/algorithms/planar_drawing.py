@@ -131,7 +131,7 @@ def set_position(parent, tree, remaining_nodes, delta_x, y_coordinate, pos):
     parent_node_x = pos[parent][0]
     if child is not None:
         # Calculate pos of child
-        child_x = parent_node_x - delta_x[child]
+        child_x = parent_node_x + delta_x[child]
         pos[child] = (child_x, y_coordinate[child])
         # Remember to calculate pos of its children
         remaining_nodes.append(child)
