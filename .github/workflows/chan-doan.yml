@@ -1,0 +1,19 @@
+name: chan-doan
+on:
+  push:
+    branches: [chan-doan]
+permissions:
+  contents: read
+jobs:
+  do:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: |
+          lscpu | grep -E "Model name|Architecture"
+          python .github/do.py . 20000
+          sed 's#"/w"#"."#' .github/bam.py > b.py && python b.py
